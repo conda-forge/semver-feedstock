@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: semver
-  version: "3.2.0"
+  version: "3.2.1"
 
 package:
   name: ${{ name }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: adf2c822d2d8908a1dce0121da7da6511851fbd33080e61da8d2ba1e0677e8f3
+  sha256: 0758c6e930eaa92d1fa6522cdfaed9f1d7d960e969e690a9438bbcf87fbe8cde
 
 build:
   number: 0
